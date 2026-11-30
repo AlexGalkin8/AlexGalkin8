@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Aleksandr 👋
 
-<!--
-**AlexGalkin8/AlexGalkin8** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Render programmer focused on real-time graphics and game development.
 
-Here are some ideas to get you started:
+I'm building [BorealEngine](https://github.com/AlexGalkin8/BorealEngine), a personal C++20 game engine where I explore rendering techniques, engine architecture, and GPU debugging.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Projects
+
+- **[BorealEngine](https://github.com/AlexGalkin8/BorealEngine)** — a game engine built from scratch with a DirectX 12 renderer.
+- **[CudaAlgorithms](https://github.com/AlexGalkin8/CudaAlgorithms)** — experiments with GPU programming and parallel algorithms.
+
+### Follow my work
+
+I share engine progress and rendering experiments on [X](https://x.com/alexandgalkin).
