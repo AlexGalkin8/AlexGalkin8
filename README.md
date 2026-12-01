@@ -4,9 +4,9 @@ Rendering engineer focused on real-time graphics and game development.
 
 I'm building [BorealEngine](https://github.com/AlexGalkin8/BorealEngine), a personal C++20 game engine where I explore rendering techniques, engine architecture, and GPU debugging.
 
-[![PBR material test rendered in BorealEngine](https://raw.githubusercontent.com/AlexGalkin8/BorealEngine/main/docs/images/pbr-materials.png)](https://github.com/AlexGalkin8/BorealEngine)
+[![BorealEngine editor with viewport, model hierarchy and transform controls](images/editor-workspace.png)](https://github.com/AlexGalkin8/BorealEngine)
 
-*Rendered in BorealEngine. Material-test artwork by ft-lab, CC0. [Capture details and credits](https://github.com/AlexGalkin8/BorealEngine/blob/main/docs/images/README.md).*
+*BorealEngine editor: viewport, imported model hierarchy, transform gizmo and object properties. Material-test artwork by ft-lab, CC0.*
 
 ### Projects
 
